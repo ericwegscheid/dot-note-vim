@@ -32,9 +32,6 @@ syn spell toplevel
 syn case ignore
 syn sync linebreaks=1
 
-syn match noteTodo             /TODO/
-hi link noteTodo               Red
-
 syn match noteBrackets         /\[\|\]/
 hi link noteBrackets           Blue
 
@@ -52,6 +49,18 @@ hi link notePipe               SubBlue
 
 syn match noteListItem         /^\s*[-*+]\s\+/
 hi link noteListItem           Magenta
+
+" single characters
+
+syn match noteTilde              /\~/
+hi link noteTilde                SubBlue
+
+syn match noteDollar             /\$/
+hi link noteDollar               SubGreen
+
+syn match noteExclamation        /\!/
+hi link noteExclamation          SubYellow
+
 
 " oneline groups
 
@@ -77,7 +86,7 @@ syn match noteCarrot             /\^\([^\^]\{-}\)\^/
 hi link noteCarrot               Yellow
 
 syn match noteConceal            "¤"
-hi link noteConceal              SubGreen
+hi link noteConceal              SubBlack
 
 " multiline groups
 syn region noteCodeBlock start=/```/ end=/```/ keepend
@@ -93,13 +102,13 @@ hi link noteTitle              SubRed
 syn match noteUrl              /\(https\?\):\/\/\([a-z0-9\-]\+\.\)\+[a-z0-9\-]\+[^ ]\+/
 hi link noteUrl                SubMagenta
 
-syn match noteLink             /\(file\):\/\/\/[a-z0-9\-\.\/ ]\+/
+syn match noteLink             /\(file\):\/\/\(\/\|\.\./?\/\)[a-z0-9\-\.\/ ]\+/
 hi link noteLink               SubMagenta
 
 syn match noteCommentLine      /^\s*\/\/.*$/   contains=noteTodo
 hi link noteCommentLine        Comment
 
-syn match noteArrow            /\-\->\|<\-\-/
+syn match noteArrow            /\-\+>\|<\-\+/
 hi link noteArrow              Magenta
 
 syn match noteMention          /@\S\+/
