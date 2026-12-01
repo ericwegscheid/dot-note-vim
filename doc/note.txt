@@ -8,9 +8,9 @@ CONTENTS                                                       *note-contents*
 
     1. Introduction ........................ |note-introduction|
     2. The note format ..................... |note-format|
-    3. Mappings ............................. |note-mappings|
-    4. Syntax groups ........................ |note-syntax|
-    5. License ............................... |note-license|
+    3. Mappings ............................ |note-mappings|
+    4. Syntax groups ....................... |note-syntax|
+    5. License ............................. |note-license|
 
 ==============================================================================
 1. Introduction                                            *note-introduction*
