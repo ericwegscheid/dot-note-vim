@@ -102,7 +102,7 @@ hi link noteTitle              SubRed
 syn match noteUrl              /\(https\?\):\/\/\([a-z0-9\-]\+\.\)\+[a-z0-9\-]\+[^ ]\+/
 hi link noteUrl                SubMagenta
 
-syn match noteLink             /\(file\):\/\/\(\/\|\.\./?\/\)[a-z0-9\-\.\/ ]\+/
+syn match noteLink             /\(file\):\/\/\(\/\|\.\.\?\/\)[a-z0-9\-\.\/ ]\+/
 hi link noteLink               SubMagenta
 
 syn match noteCommentLine      /^\s*\/\/.*$/   contains=noteTodo
